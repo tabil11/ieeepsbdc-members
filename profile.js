@@ -1,4 +1,4 @@
-var FIELDS = ['currentPos','prevPos','memberId','memberStatus','award','globalPos'];
+var FIELDS = ['currentPos','prevPos','institution','memberId','memberStatus','award','globalPos'];
 var _slug, _defaults, _profile;
 
 function initProfile(slug, defaults) {
