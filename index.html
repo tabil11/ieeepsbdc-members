@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Executive Committee — IEEE Photonics Society Bangladesh Chapter</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.members-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; max-width: 800px; margin: 0 auto; padding: 32px 16px 48px; }
+.member-card { background: var(--card-bg); border-radius: 12px; border: 1px solid var(--border); padding: 24px; text-align: center; text-decoration: none; color: var(--text); transition: transform 0.2s, box-shadow 0.2s; display: block; }
+.member-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+.card-avatar { width: 80px; height: 80px; border-radius: 50%; background: var(--accent-light); display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; font-size: 28px; color: var(--ieee-blue); font-weight: 700; font-family: var(--font-display); }
+.card-name { font-family: var(--font-display); font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+.card-pos { color: var(--ieee-orange); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+.page-title { text-align: center; padding: 32px 16px 0; }
+.page-title h2 { font-family: var(--font-display); font-size: 28px; color: var(--text); }
+.page-title p { color: var(--text-secondary); font-size: 14px; margin-top: 4px; }
+</style>
+</head>
+<body>
+<header class="header">
+  <a href="https://ieeepsbdc.org" class="header-logo"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="16" fill="#00629B"/><path d="M10 18 Q18 8 26 18 Q18 28 10 18Z" fill="#F37021" opacity="0.9"/><circle cx="18" cy="18" r="4" fill="white"/><path d="M14 18h8M18 14v8" stroke="white" stroke-width="1.5"/></svg></a>
+  <div class="header-text"><h1>IEEE Photonics Society</h1><p>Bangladesh Chapter</p></div>
+  <a class="header-link" href="https://ieeepsbdc.org" target="_blank">ieeepsbdc.org</a>
+</header>
+<div class="page-title">
+  <h2>Executive Committee 2026</h2>
+  <p>Meet the dedicated leadership driving our chapter's mission</p>
+</div>
+<div class="members-grid">
+  <a class="member-card" href="nasrin/"><div class="card-avatar">N</div><div class="card-name">Prof Dr. Nasrin Sultana</div><div class="card-pos">Chair</div></a>
+  <a class="member-card" href="tabil/"><div class="card-avatar">T</div><div class="card-name">Md. Tabil Ahammed</div><div class="card-pos">Vice Chair</div></a>
+  <a class="member-card" href="shirin/"><div class="card-avatar">S</div><div class="card-name">Shirin Sultana</div><div class="card-pos">Secretary</div></a>
+  <a class="member-card" href="moynul/"><div class="card-avatar">M</div><div class="card-name">Md. Moynul Islam</div><div class="card-pos">Treasurer</div></a>
+</div>
+<footer class="footer">IEEE Photonics Society Bangladesh Chapter · <a href="https://ieeepsbdc.org" target="_blank">ieeepsbdc.org</a></footer>
+</body>
+</html>
